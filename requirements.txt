@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+torch
+casadi
+cantera
+statsmodels

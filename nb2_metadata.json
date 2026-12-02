@@ -1,0 +1,94 @@
+{
+  "scenarios": {
+    "S1": {
+      "lhv": 0.0,
+      "comp": false,
+      "noise": 0.0,
+      "load": "constant",
+      "amp": 0.0,
+      "name": "Nominal baseline"
+    },
+    "S2": {
+      "lhv": 0.05,
+      "comp": false,
+      "noise": 0.0,
+      "load": "constant",
+      "amp": 0.0,
+      "name": "Low fuel variability"
+    },
+    "S3": {
+      "lhv": 0.15,
+      "comp": true,
+      "noise": 0.0,
+      "load": "constant",
+      "amp": 0.0,
+      "name": "High fuel variability"
+    },
+    "S4": {
+      "lhv": 0.0,
+      "comp": false,
+      "noise": 0.5,
+      "load": "constant",
+      "amp": 0.0,
+      "name": "Low sensor noise"
+    },
+    "S5": {
+      "lhv": 0.0,
+      "comp": false,
+      "noise": 2.0,
+      "load": "constant",
+      "amp": 0.0,
+      "name": "High sensor noise"
+    },
+    "S6": {
+      "lhv": 0.0,
+      "comp": false,
+      "noise": 0.0,
+      "load": "ramp",
+      "amp": 0.1,
+      "name": "Load ramp"
+    },
+    "S7": {
+      "lhv": 0.0,
+      "comp": false,
+      "noise": 0.0,
+      "load": "step",
+      "amp": 0.15,
+      "name": "Load steps"
+    },
+    "S8": {
+      "lhv": 0.05,
+      "comp": false,
+      "noise": 0.5,
+      "load": "ramp",
+      "amp": 0.1,
+      "name": "Combined moderate"
+    },
+    "S9": {
+      "lhv": 0.15,
+      "comp": true,
+      "noise": 2.0,
+      "load": "step",
+      "amp": 0.15,
+      "name": "Combined severe"
+    }
+  },
+  "T": 5000,
+  "dt": 1.0,
+  "seed_base": 2000,
+  "split": "chronological 70/15/15 per scenario",
+  "quick": false,
+  "pid_gains": {
+    "Kp": 8e-05,
+    "Ki": 1.6e-06,
+    "Kd": 0.0
+  },
+  "outputs": [
+    "T_c",
+    "p_s",
+    "T_s",
+    "O2",
+    "CO",
+    "NOx"
+  ]
+}

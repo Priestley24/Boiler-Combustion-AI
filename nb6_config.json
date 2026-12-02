@@ -1,0 +1,61 @@
+{
+  "controllers": {
+    "PID": [
+      "PID",
+      true,
+      false,
+      null
+    ],
+    "MPC": [
+      "MPC",
+      true,
+      false,
+      null
+    ],
+    "MPC_BNN": [
+      "MPC",
+      true,
+      true,
+      "BNN"
+    ],
+    "MPC_MCD": [
+      "MPC",
+      true,
+      true,
+      "MCD"
+    ],
+    "MPC_DE": [
+      "MPC",
+      true,
+      true,
+      "DE"
+    ]
+  },
+  "n_rep": 3,
+  "seed_base": 6000,
+  "fault_protocol": "structured",
+  "sigma_source": "nb3",
+  "sigma_base": {
+    "BNN": [
+      17.184471130371094,
+      105925.1796875,
+      10.081690788269043
+    ],
+    "MCD": [
+      27.174070358276367,
+      129393.5859375,
+      11.639677047729492
+    ],
+    "DE": [
+      12.601216316223145,
+      140223.828125,
+      6.985988616943359
+    ]
+  },
+  "pid_gains": {
+    "Kp": 8e-05,
+    "Ki": 1.6e-06,
+    "Kd": 0.0
+  },
+  "quick": false
+}

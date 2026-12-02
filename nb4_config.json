@@ -1,0 +1,14 @@
+{
+  "thresholds": {
+    "noise_warn": 0.01,
+    "noise_fail": 0.04,
+    "drift_warn": 0.015,
+    "drift_fail": 0.05
+  },
+  "h_flag": 0.7,
+  "T_on": 1250,
+  "T_run": 5000,
+  "train_seed": 4001,
+  "test_seed": 4002,
+  "quick": false
+}
