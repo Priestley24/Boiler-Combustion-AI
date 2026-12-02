@@ -8,11 +8,13 @@ The work builds on the first author's master's dissertation, *Uncertainty-Aware 
 
 ## Contents
 
-| Folder or file | What it contains |
+All files are in the top level of the repository.
+
+| Files | What they contain |
 |---|---|
-| `notebooks/` | Seven Jupyter notebooks (NB1 to NB7) that reproduce every result in the article |
-| `results/` | The data files written by the notebooks in the run reported in the article |
-| `results/figures/` | Figures written by the notebooks |
+| `NB1_...ipynb` to `NB7_...ipynb` | Seven Jupyter notebooks that reproduce every result in the article |
+| `nb1_*.csv` to `nb7_*.csv`, `*.json` | The data files written by the notebooks in the run reported in the article |
+| `*.png` | Figures written by the notebooks |
 | `requirements.txt` | Python packages used |
 | `LICENSE` | Licence for the code (MIT) |
 
@@ -48,7 +50,7 @@ Perdana, A. Coal Fired Power Plant Thermal Performance Dataset. Kaggle, 2023. ht
 
 ## Licence
 
-The code is released under the MIT licence (see `LICENSE`). The data files in `results/` are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+The code is released under the MIT licence (see `LICENSE`). The data files (`.csv`, `.json`) and figures are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
 
 ## Contact
 
